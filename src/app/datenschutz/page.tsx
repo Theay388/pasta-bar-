@@ -8,7 +8,7 @@ export default function Datenschutz() {
   return (
     <LegalPage title="Datenschutzerklärung">
       <h2>1. Verantwortlicher</h2>
-      <p>Gianni&apos;s Pasta-Bar, <mark>Inhaber: Vor- und Nachname</mark>, {CONTACT.street}, {CONTACT.zip} {CONTACT.city}, Telefon {CONTACT.phoneDisplay}, E-Mail {CONTACT.email}</p>
+      <p>Pasta Bar Gianni Gillone, Inhaber: Gianni Gillone, {CONTACT.street}, {CONTACT.zip} {CONTACT.city}, Telefon {CONTACT.phoneDisplay}, E-Mail {CONTACT.email}</p>
       <h2>2. Hosting</h2>
       <p>Diese Website wird bei <mark>Hosting-Anbieter eintragen (z. B. Vercel Inc., Region Frankfurt)</mark> gehostet. Beim Aufruf werden technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser) in Server-Logfiles verarbeitet, um die Website sicher und stabil bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.</p>
       <h2>3. Reservierungs- und Catering-Anfragen</h2>
