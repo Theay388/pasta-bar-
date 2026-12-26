@@ -15,7 +15,7 @@ Photos are placeholders (named slots). Next step: the admin panel for Gianni.
    npm install
    npm run dev
    ```
-3. Open http://localhost:3000
+3. Open https://giannis-pasta-bar.vercel.app/
 
 Test the production build: `npm run build && npm start`
 
