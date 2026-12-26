@@ -94,6 +94,7 @@ export default function MenuSection({ photos }: { photos: Record<string, Resolve
 
         <div className="mt-12 text-center">
           <a href="/speisekarte" className="btn btn-outline group">Unsere vollständige Speisekarte <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden /></a>
+          <p className="mx-auto mt-6 max-w-xl text-[13px] text-charcoal/55">Alle Preise in Euro inkl. gesetzlicher MwSt. Informationen zu Allergenen und Zusatzstoffen erhalten Sie gern bei unserem Personal.</p>
         </div>
       </div>
     </section>

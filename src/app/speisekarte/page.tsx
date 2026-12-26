@@ -42,6 +42,7 @@ export default function Speisekarte() {
             </section>
           ))}
         </div>
+        <p className="mt-16 border-t border-charcoal/10 pt-6 text-[13px] text-charcoal/55">Alle Preise in Euro inkl. gesetzlicher MwSt. Informationen zu Allergenen und Zusatzstoffen erhalten Sie gern bei unserem Personal.</p>
       </main>
       <Footer />
     </>
