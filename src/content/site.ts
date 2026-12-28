@@ -123,7 +123,7 @@ export const MENU: Category[] = [
     dishes: [
       { name: 'Pasta al Pomodoro', description: 'Tomatensauce', price: 13.5 },
       { name: 'Pasta all’Arrabbiata', description: 'Scharf', price: 13.5 },
-      { name: 'Spaghetti Aglio e Olio', description: 'Scharf', price: 13.5 },
+      { name: 'Spaghetti Aglio e Oglio', description: 'Scharf', price: 13.5 },
       { name: 'Pasta al Gorgonzola', price: 14.5 },
       { name: 'Pasta mit Spinat, Champignons und Trüffelöl', price: 14.5 },
       { name: 'Pasta alla Carbonara', price: 14.5, photo: 'carbonara' },
@@ -299,12 +299,12 @@ export const STORY = {
   lead: 'Eine kleine, feine Auswahl frischer Pasta – und dazu der passende Wein, persönlich vom Chef empfohlen.',
   paragraphs: [
     'Gianni Gillone stammt aus Ulassai, einem Dorf auf Sardinien. Dort lernte er Anfang der 1980er-Jahre das Kochen und die Vielfalt der sardischen Küche kennen. Seine erste Stelle fand er in der Bar „Su Bulliciu“ in seinem Heimatort.',
-    'Ab 1989 verbrachte er die Winter in Berlin und die Sommer auf Sardinien. 1991 blieb er ganz: zuerst als Koch im Restaurant „Anselmo“ in Charlottenburg, ab Ende 1994 als Küchenchef und Teilhaber im „Ana e Bruno“.',
+    'Ab 1987 verbrachte er die Winter in Berlin und die Sommer auf Sardinien. 1991 blieb er ganz: zuerst als Koch im Restaurant „Anselmo“ in Charlottenburg, ab Ende 1994 als Küchenchef und Teilhaber im „Ana e Bruno“.',
     'Im Oktober 2004 eröffnete er seine eigene Pasta-Bar in Berlin-Mitte, nur ein paar Schritte von der Volksbühne entfernt: schlichtes Holzmobiliar, eine Fensterfront in Orange und Grün, Regale voller italienischer Lebensmittel und Weine vom einfachen Chianti bis zum Amarone.',
   ],
   timeline: [
     { year: '1980er', text: 'Ausbildung zum Koch auf Sardinien' },
-    { year: '1989', text: 'Erste Winter in Berlin' },
+    { year: '1987', text: 'Erste Winter in Berlin' },
     { year: '1991', text: 'Koch im „Anselmo“, Charlottenburg' },
     { year: '1994', text: 'Küchenchef & Teilhaber im „Ana e Bruno“' },
     { year: '2004', text: 'Eröffnung der eigenen Pasta-Bar' },
