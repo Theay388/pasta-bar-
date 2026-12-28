@@ -25,7 +25,7 @@ export default function Hero({ photo }: { photo: ResolvedPhoto }) {
 
       <div className="container-x pb-16 pt-32 md:pt-24">
         <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 1.3 }} className="eyebrow !text-[#F2A26B]">
-          Seit 2004 in Berlin
+          Seit 2004
         </motion.span>
         <h1 className="mt-5 max-w-[860px] font-serif text-[clamp(2.9rem,7vw,5.6rem)] font-normal leading-[1.02]">
           {words.map((line, li) => (

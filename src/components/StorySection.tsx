@@ -12,7 +12,7 @@ export default function StorySection({ gianni, regal }: { gianni: ResolvedPhoto;
           <Parallax offset={30} className="absolute left-0 top-0 h-[85%] w-[78%]"><PhotoFrame photo={gianni} sizes="(min-width:1024px) 40vw, 80vw" className="h-full w-full rounded-[22px] shadow-card" /></Parallax>
           <Parallax offset={-50} className="absolute bottom-0 right-0 z-[1] h-[48%] w-[46%]"><PhotoFrame photo={regal} compact sizes="(min-width:1024px) 22vw, 45vw" className="h-full w-full rounded-[22px] border-[6px] border-cream shadow-lift" /></Parallax>
           <div className="absolute bottom-8 left-0 z-[2] rounded-2xl bg-forest px-6 py-5 text-cream shadow-lift sm:-left-6">
-            <span className="block font-serif text-[44px] leading-none text-[#F2A26B]"><CountUp from={1989} to={2004} duration={2} /></span>
+            <span className="block font-serif text-[44px] leading-none text-[#F2A26B]"><CountUp from={1987} to={2004} duration={2} /></span>
             <span className="text-sm">eröffnet im Oktober</span>
           </div>
         </Reveal>
